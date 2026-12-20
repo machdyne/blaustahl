@@ -7729,7 +7729,7 @@
 				)
 			)
 		)
-		(property "Value" "MB85RS16"
+		(property "Value" "MB85RS64"
 			(at 0.05 1.5875 90)
 			(layer "F.Fab")
 			(hide yes)
